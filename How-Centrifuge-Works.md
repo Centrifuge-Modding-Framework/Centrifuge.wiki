@@ -43,6 +43,7 @@ The toolset consists of:
 ▐ Reactor Settings System  
 ▐ Common Logging System  
 ▐ Virtual File System  
+▐ Messenger System  
 ▐ Asset Loading System  
 ▐ Game-independent Hotkey Management & Basic Input Processing  
 ▐ Various .NET Framework extensions
