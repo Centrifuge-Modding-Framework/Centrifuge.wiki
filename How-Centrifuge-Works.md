@@ -31,7 +31,7 @@ Mods are initialized according to the following action sequence:
 ▐ Find initializer method configured using the entry point attribute and call it.  
 ▐ If we're dealing with `MonoBehaviour` and it was deactivated on creation, reactivate it.  
 
-#### Reactor.API
+### Reactor.API
 This passive component provides a common set of tools for Game Support Libraries and Mods alike, so you can focus on what's important, rather than write boilerplate or "core" libraries and possibly give up before even getting started on modding your game. This is also what you'll get by default by downloading the Centrifuge.Mod.SDK NuGet package.
   
 The toolset consists of:  
