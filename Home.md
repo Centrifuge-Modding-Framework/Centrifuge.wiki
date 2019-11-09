@@ -16,8 +16,15 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 > [The Mod Manifest (mod.json)](#)  
 > Best to learn this first, you're not going to be writing a lot of those, but knowledge is power nevertheless.
 >
-> [Getting Started](#)  
+> [Getting Started with Mod Development](#)  
 > Crash course into making your own mods for Unity-based games.  
+>  
+> #### Game Support Library Development
+> [Game Support Library - Preface](#)  
+> Get to know the responsibilities of a GSL, and why was that concept invented in the first place.  
+>  
+> [Getting Started with GSL Development](#)  
+> Ready for a deep dive? This is the part where you get your hands dirty, so others don't have to
 >  
 > #### Reactor Game Agnostic API Documentation And Examples
 > [Settings System](#)   
