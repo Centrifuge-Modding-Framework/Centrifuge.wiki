@@ -28,7 +28,7 @@ Mods are initialized according to the following action sequence:
 ▐ If dealing with MonoBehaviour entry point:  
 &nbsp; &nbsp; ◿ Use Game Object Bridge to create a Unity Game Object.  
 &nbsp; &nbsp; ◿ Call `DontDestroyOnLoad` on the created Game Object.  
-&nbsp; &nbsp; ◿ Deactivate the Game Object if `AwakeAfterInitialize` was requested in the entry point attribute.  
+&nbsp; &nbsp; ◿ Deactivate the Game Object if `AwakeAfterInitialize` was requested.  
 &nbsp; &nbsp; ◿ Attach the entry point to the Game Object.  
 ▐ If dealing with a regular class entry point:  
 &nbsp; &nbsp; ◿ Create the entry point's instance using `Activator.CreateInstance`.  
