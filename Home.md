@@ -34,5 +34,8 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 > [Messaging System](#)  
 > Learn how to talk to other mods and create bridges between the gaps y'all created for yourselves.  
 >  
+> [Input System](#)  
+> Bind hotkeys and process input independently of the game. Or integrate the system with that game!  
+>  
 > [AssetBundle Loader](#)  
 > Game agnostic doesn't mean featureless! Reactor API allows you to load all the resources your mod could possibly need.
