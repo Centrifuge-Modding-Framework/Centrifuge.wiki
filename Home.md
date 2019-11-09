@@ -4,7 +4,7 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 ## Table of Contents
 ### User Mode
 > #### The How & Why
-> [How Centrifuge works](#)  
+> [How Centrifuge works](https://github.com/Ciastex/Centrifuge/wiki/How-Centrifuge-Works)  
 >
 > [Why Centrifuge?](#)  
 >  
