@@ -24,7 +24,7 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 > Get to know the responsibilities of a GSL, and why was that concept invented in the first place.  
 >  
 > [Getting Started with GSL Development](#)  
-> Ready for a deep dive? This is the part where you get your hands dirty, so others don't have to
+> Ready for a deep dive? This is the part where you get your hands dirty, so others don't have to.
 >  
 > #### Reactor Game Agnostic API Documentation And Examples
 > [Settings System](#)   
