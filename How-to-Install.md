@@ -19,7 +19,7 @@ Run the game with `-console` parameter to show Centrifuge command line. To learn
 
 &nbsp; ▐ Right-click on the game title under the Library in Steam and select Properties.  
 &nbsp; ▐ Under the General tab click the Set launch options... button.  
-&nbsp; ▐ Enter the launch options you wish to apply (be sure to separate each code with a space) and click OK.  
+&nbsp; ▐ Enter the launch options you wish to apply (separate each parameter with a space) and click OK.  
 &nbsp; ▐ Close the game's Properties window and launch the game.  
 
 A command line window showing Centrifuge initialization process should pop up before the game shows its window.  
