@@ -7,7 +7,7 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 > [How Centrifuge works](https://github.com/Ciastex/Centrifuge/wiki/How-Centrifuge-Works)  
 >  
 > #### The Get & Use 
-> [How to Install](#)  
+> [How to Install](https://github.com/Ciastex/Centrifuge/wiki/How-to-Install)  
 >
 > [Getting unstable Builds](#)
 
