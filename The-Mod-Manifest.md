@@ -24,3 +24,16 @@ Allows you to specify the position of your mod in the load order. Higher value m
 
 **▐ `SkipLoad` : `bool`** `<false>`  
 If set to `true`, the mod will not be loaded.
+
+### Example `mod.json` file
+```json
+{
+  "FriendlyName": "ExampleMod",
+  "Author": "You",
+  "Contact": "0451",
+  "ModuleFileName": "ExampleMod.dll",
+  "Dependencies": [],
+  "SkipLoad": false,
+  "Priority": 10
+}
+```
