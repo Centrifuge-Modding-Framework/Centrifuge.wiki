@@ -12,7 +12,7 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 
 ### Developer Mode
 > #### Mod Development
-> [The Mod Manifest (mod.json)](#)  
+> [The Mod Manifest (mod.json)](https://github.com/Ciastex/Centrifuge/wiki/The-Mod-Manifest)  
 > Best to learn this first, you're not going to be writing a lot of those, but knowledge is power nevertheless.
 >
 > [Getting Started with Mod Development](#)  
