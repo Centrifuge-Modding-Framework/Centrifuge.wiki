@@ -5,11 +5,10 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 ### User Mode
 > #### The How  
 > [How Centrifuge works](https://github.com/Ciastex/Centrifuge/wiki/How-Centrifuge-Works)  
->  
-> #### The Get & Use 
-> [How to Install](https://github.com/Ciastex/Centrifuge/wiki/How-to-Install)  
+> Familiarizing yourself with the entire mod loader initialization process helps both when reporting bugs and creating mods using Centrifuge.
 >
-> [Getting unstable Builds](#)
+> [How to Install](https://github.com/Ciastex/Centrifuge/wiki/How-to-Install)   
+> Ready to give us a shot? Here's how.  
 
 ### Developer Mode
 > #### Mod Development
