@@ -8,6 +8,8 @@ This parameter allows you to provide a human-readable, short name for your mod. 
 Your mod's DLL file name. Usually the same as project name + `.dll` at the end. This is what actually tells Centrifuge where your mod's code is located.
 
 ### Optional Manifest Parameters
+Values in <> denote the defaults when properties are not provided.  
+
 **▐ `Author` : `string`** `<string.Empty>`  
 Specifies the author, the creator of the mod. That means you, duh.  
 
