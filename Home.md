@@ -1,6 +1,6 @@
 Welcome to Centrifuge Project wiki pages. Feel free to look around, educate yourself...  
-**The documentation is still a work-in-progress, things are bound to change, including this very page.**
-  
+**The documentation is still a work-in-progress, things are bound to change, including this very page.**  
+
 ## Table of Contents
 ### User Mode
 > #### The How  
@@ -43,3 +43,10 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 >  
 > [AssetBundle Loader](#)  
 > Game agnostic doesn't mean featureless! Reactor API allows you to load all the resources your mod could possibly need.
+
+#### Developer Badges  
+> **Black on white, black without background**  
+> [![black-on-white](https://github.com/Ciastex/Centrifuge/blob/master/Centrifuge.Shared/Graphics/cnfg_black_badge.png)](https://github.com/Ciastex/Centrifuge/blob/master/Centrifuge.Shared/Graphics/cnfg_black_badge.png) [![black-nobg](https://github.com/Ciastex/Centrifuge/blob/master/Centrifuge.Shared/Graphics/cnfg_black_badge_nobg.png)](https://github.com/Ciastex/Centrifuge/blob/master/Centrifuge.Shared/Graphics/cnfg_black_badge_nobg.png)  
+>
+> **Inverse**  
+> [![white-on-black](https://github.com/Ciastex/Centrifuge/blob/master/Centrifuge.Shared/Graphics/cnfg_white_badge.png)](https://github.com/Ciastex/Centrifuge/blob/master/Centrifuge.Shared/Graphics/cnfg_white_badge.png) [![white-nobg](https://github.com/Ciastex/Centrifuge/blob/master/Centrifuge.Shared/Graphics/cnfg_white_badge_nobg.png)](https://github.com/Ciastex/Centrifuge/blob/master/Centrifuge.Shared/Graphics/cnfg_white_badge_nobg.png) 
