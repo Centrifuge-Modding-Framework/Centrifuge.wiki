@@ -18,6 +18,9 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 > [Getting Started with Mod Development](#)  
 > Crash course into making your own mods for Unity-based games.  
 >  
+> [Building Centrifuge](https://github.com/Ciastex/Centrifuge/wiki/Building-Centrifuge)
+> Want to contribute? Here's how to build and test the damn thing! Windows *and* Linux supported!
+> 
 > #### Game Support Library Development
 > [Game Support Library - Preface](#)  
 > Get to know the responsibilities of a GSL, and why was that concept invented in the first place.  
