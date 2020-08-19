@@ -15,6 +15,9 @@ Step 3: Press 'Install' button!
 Step 4: Enjoy!  
 ![enjoy](https://img.vddcore.eu/3NkNB8V.png)
 
+### But I have questions!
+Yeah? [This is the place to ask them.](https://discord.gg/dhju4gQ)
+
 ### Installation process - The Hard Way
 Firstly, [head here](https://github.com/Ciastex/Centrifuge/releases/latest). This link will lead you to the latest binary release. Download the `.zip` file called `Centrifuge-X.Y.Z` where X, Y and Z are the version numbers. Open it up.
 
