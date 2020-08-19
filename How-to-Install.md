@@ -1,6 +1,21 @@
 A tool is only useful if there are people using it. This document aims to clearly explain how to install Centrifuge into any Unity game using concrete game examples. Note that even though this page uses certain games to describe the process, same principles apply for any Unity 5 game.
 
-### Installation process
+### Installation process - The Easy Way
+Head [over here](https://github.com/Ciastex/Centrifuge/releases/latest). Grab the `Centrifuge.Installer.zip` package. Open it up, extract wherever. Run `Centrifuge.Installer.exe`. Windows will probably yell at you because the executable is not signed. It's fine. Run it anyway. A window will pop up. Follow the images in order and you'll get Centrifuge installed just fine. Hopefully.  
+
+Step 1: Press the '...' button!  
+![browse](https://img.vddcore.eu/SUX4AwP.png)  
+
+Step 2: Navigate to your game's directory!  
+![select](https://img.vddcore.eu/Vx25aXn.png)  
+
+Step 3: Press 'Install' button!  
+![install](https://img.vddcore.eu/4cwaHCe.png)  
+
+Step 4: Enjoy!  
+![enjoy](https://img.vddcore.eu/3NkNB8V.png)
+
+### Installation process - The Hard Way
 Firstly, [head here](https://github.com/Ciastex/Centrifuge/releases/latest). This link will lead you to the latest binary release. Download the `.zip` file called `Centrifuge-X.Y.Z` where X, Y and Z are the version numbers. Open it up.
 
 You will see two directories. `Centrifuge` and `Managed`. Open up a new explorer window and navigate to your game's data directory.
