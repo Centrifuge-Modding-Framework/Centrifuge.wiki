@@ -3,6 +3,7 @@ Settings system provides an easy and streamlined way for your mods to store the 
 ### A practical example
 ```CSharp
 using System;
+using System.Collections.Generic;
 using Reactor.API.Attributes;
 using Reactor.API.Configuration;
 using Reactor.API.Interfaces.Systems;
