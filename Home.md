@@ -29,7 +29,7 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 > Ready for a deep dive? This is the part where you get your hands dirty, so others don't have to.
 >  
 > #### Reactor Game Agnostic API Documentation And Examples
-> [Settings System](#)   
+> [Settings System](https://github.com/Ciastex/Centrifuge/wiki/Settings-system)   
 > Learn how to leverage the Reactor Settings System in the best way possible.  
 >  
 > [Logging System](#)  
@@ -37,9 +37,6 @@ Welcome to Centrifuge Project wiki pages. Feel free to look around, educate your
 >  
 > [Virtual File System](#)  
 > Manage your mod's data without littering around!  
->  
-> [Messaging System](#)  
-> Learn how to talk to other mods and create bridges between the gaps y'all created for yourselves.  
 >  
 > [Input System](#)  
 > Bind hotkeys and process input independently of the game. Or integrate the system with that game!  
