@@ -42,5 +42,16 @@ Run the game with `-console` parameter to show Centrifuge command line. To learn
 
 A command line window showing Centrifuge initialization process should pop up before the game shows its window.  
 
+### Troubleshooting
+Sometimes the defaults won't work for every game and you'll encounter weird issues like hotkey manager not detecting any key presses. To remedy this, you'll have to scout for a viable entry point DLL that differs from `Assembly-CSharp.dll`. The process itself is simple, but takes some experimentation:
+
+&nbsp; ▐ Remove the patched .dll file. If installed previously, the first one will be `Assembly-CSharp.dll`.  
+&nbsp; ▐ Rename the existing `.dll.backup` to `.dll` in order to restore original.  
+&nbsp; ▐ Pick another `.dll` file in the directory you'd like to try and launch your favorite terminal emulator.  
+&nbsp; ▐ Execute: `spindle.exe -s Centrifuge.dll -t TheChosenDll.dll`  
+
+It is unnecessary to remove any `.dev.dll` files created, should you need them.  
+Launch the game and try again. If you're a GSL developer, you definitely want to provide an easy way for users to install that kinda stuff.
+
 ### Conclusion
 That's it. Centrifuge is now installed. If you encounter problems during the process, don't be afraid to [hop on our Discord server](https://discord.gg/dhju4gQ) and show us what's wrong. Ideas on how to improve the guide are also welcome. Hope to see you there.
